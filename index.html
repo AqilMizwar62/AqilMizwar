@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Richard hanrick">Aqil Mizwar</h1>
+
+          <p class="title">Software Engineer Student</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+  <li class="contact-item">
+    <div class="icon-box">
+      <ion-icon name="mail-outline"></ion-icon>
+    </div>
+    <div class="contact-info">
+      <p class="contact-title">Email</p>
+      <a href="mailto:aqilmizwar42@gmail.com" class="contact-link">aqilmizwar42@gmail.com</a>
+    </div>
+  </li>
+
+  <li class="contact-item">
+    <div class="icon-box">
+      <ion-icon name="phone-portrait-outline"></ion-icon>
+    </div>
+    <div class="contact-info">
+      <p class="contact-title">Phone</p>
+      <a href="tel:+601121634293" class="contact-link">+6011-21634293</a>
+    </div>
+  </li>
+
+  <li class="contact-item">
+    <div class="icon-box">
+      <ion-icon name="calendar-outline"></ion-icon>
+    </div>
+    <div class="contact-info">
+      <p class="contact-title">Birthday</p>
+      <time datetime="2004-03-15">March 15, 2004</time>
+    </div>
+  </li>
+
+  <li class="contact-item">
+    <div class="icon-box">
+      <ion-icon name="location-outline"></ion-icon>
+    </div>
+    <div class="contact-info">
+      <p class="contact-title">Location</p>
+      <address>Kota Bharu, Kelantan</address>
+    </div>
+  </li>
+
+</ul>
+
+      </div>
+
+    </aside>
+
+
+     <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I am a final-year Software Engineering student at Universiti Malaysia Terengganu, with a strong passion for software development and a commitment to continuous learning. 
+            Im looking for an internship opportunity to apply my academic knowledge and gain practical experience in the field of software engineering.
+          </p>
+
+          <p>
+            I have a solid foundation in programming languages such as Java, HTML, CSS, and JavaScript, and I am eager to contribute my skills to real-world projects.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Relevant Coursework</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web Application</h4>
+
+                <p class="service-item-text">
+                  Development of web applications using HTML, CSS, and JavaScript, with a focus on responsive design and user experience.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Database</h4>
+
+                <p class="service-item-text">
+                  Design and implementation of relational databases using MySQL, including data modeling and SQL query optimization.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Software Requirements</h4>
+
+                <p class="service-item-text">
+                  Analysis and documentation of software requirements, including use case modeling and requirement specification.
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Software Testing</h4>
+
+                <p class="service-item-text">
+                   Software Test Plan (STP), Software Testing Description (STD) for software testing and quality assurance.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!--
+          - Project Experiences
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Project Experiences</h3>
+
+          <p class="about-text">During my studies, I have developed several projects by applying 
+            academic knowledge such as HTML, CSS, and JavaScript.
+          </p>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">
+                  <a href="https://github.com/AqilMizwar62/Hotel-Management-System.git" target="_blank" rel="noopener noreferrer">Hotel Management System</a>
+                </h4>
+
+                <div class="service-item-text">
+                  <p><b>Tech Stack:</b> Node.js, Express.js, MySQL, HTML/CSS/JS</p>
+                  <ul class="project-duties">
+                    <li>Developed a full-stack web platform for hotel staff to streamline room management, booking approvals, and sales tracking.</li>
+                    <li>Developed a system for multi-image room management (CRUD), booking payment verification, and dynamic sales and revenue tracking.</li>
+                    <li>The system features real-time updates via WebSockets and allows for managing room availability statuses.  </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">
+                  <a href="https://github.com/AqilMizwar62/FitAlchemy.git" target="_blank" rel="noopener noreferrer">FitAlchemy</a>
+                </h4>
+
+                <div class="service-item-text">
+                  <p><b>Tech Stack:</b> Node.js, Express.js, MySQL, HTML/CSS/JS, wger API, Spoonacular API</p>
+                  <ul class="project-duties">
+                    <li>Developed a full-stack web application to serve as a comprehensive platform for personal fitness and nutrition tracking.</li>
+                    <li>Integrated multiple external APIs (wger for exercises, Spoonacular for recipes) to provide dynamic content, and enabled users to create and save personalized workout routines and meal plans to a MySQL database.</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+                        <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">
+                  <a href="#" target="_blank" rel="noopener noreferrer">AgriTrack</a>
+                </h4>
+
+                <div class="service-item-text">
+                  <p><b>Tech Stack:</b>Java (Servlets, JSP, JSTL), MySQL, HTML/CSS, JavaScript</p>
+                  <ul class="project-duties">
+                    <li>Developed a full-stack web application for farmers to manage agricultural operations.</li>
+                    <li>Implemented complete CRUD functionality for crop tracking with photo uploads, and a dynamic harvest scheduling system to plan and monitor farming activities.</li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!--
+          - testimonials
+        -->
+
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">References</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Mohd Roslan bin Che Ali</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Relationship: Father<br>
+                    Contact: +6013-9825355<br>
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Habibah binti Mohamed</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Relationship: Mother<br>
+                    Contact: +6018-9754564<br>
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Dr. Wiwied Virgiyanti</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Relationship: Final-Year Supervisor<br>
+                    Contact: wiwied.virgiyanti@umt.edu.my<br>
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+              <time datetime="2021-06-14">14 June, 2021</time>
+
+              <div data-modal-text>
+                <p>
+                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
+                  lot of experience
+                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
+                  consectetur adipiscing
+                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+
+<!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="resume-content">
+          <!-- Tampilkan resume sebagai gambar agar terlihat penuh dan responsif -->
+          <img src="./assets/Resume_Aqil.png" alt="Resume Aqil Mizwar" style="width: 100%; height: auto; border-radius: 14px; box-shadow: var(--shadow-2);">
+          
+          <!-- Tombol untuk mengunduh versi PDF -->
+          <div style="text-align: center; margin-top: 25px;">
+            <a href="./assets/Resume_AqilMizwar_Internship.pdf" download style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; background: var(--bg-gradient-onyx); color: var(--orange-yellow-crayola); border: 1px solid var(--jet); border-radius: 14px; font-weight: 500; font-size: var(--fs-6);">
+              <ion-icon name="download-outline" style="font-size: 18px;"></ion-icon> Download PDF
+            </a>
+          </div>
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
