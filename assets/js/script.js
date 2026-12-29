@@ -128,19 +128,35 @@ document.addEventListener('DOMContentLoaded', () => {
     edubtop: {
       index: '01 / FLAGSHIP INTERNSHIP · BTOP WELLNESS',
       title: 'EduBTOP — Online Learning Platform',
-      tech: ['React & Vite', 'Node.js & Express MVC', 'Aiven MySQL', 'Cloudflare R2', 'Render CI/CD', 'PDF.js', 'Docker'],
+      tech: ['React & Vite', 'Node.js & Express MVC', 'TiDB Cloud (MySQL)', 'Cloudflare R2', 'Render CI/CD', 'PDF.js', 'Docker'],
       duties: [
         'Architected and deployed BTOP Wellness\'s 3-tier cloud LMS supporting BEST 3.0 SPM students, Akademi Guru teachers, and system admins across light and dark modes.',
         'Refactored the monolithic Express backend into a modular MVC structure and migrated the frontend from legacy multi-page HTML into a responsive React + Vite single-page application.',
         'Engineered 2-condition verified attendance (configurable study timer with Page Visibility auto-pause, 15s heartbeats, cumulative session resume, and comprehension Quick Quiz gate).',
         'Built a custom PDF.js canvas viewer backed by an Express Cloudflare R2 proxy (solving browser CORS blocks), multi-format quiz engine (MCQ, fill-in-the-blank, handwritten photo upload), "Saya Tak Faham" SOS Help Flags, 4-tier cascading filters, and Excel (.xlsx) + A4 PDF reports.',
-        'Hardened production reliability with account-based rate limiting (preventing shared school Wi-Fi lockouts), Malay name regex normalization (BIN/BINTI/BT), Aiven MySQL TCP keep-alive & MYT timezone sync, 13/13 UAT test pass rate, and on-site school handovers.'
+        'Hardened production reliability with account-based rate limiting (preventing shared school Wi-Fi lockouts), Malay name regex normalization (BIN/BINTI/BT), and TiDB Cloud (MySQL) TCP keep-alive & MYT timezone sync.'
       ],
       link: 'https://edu-btop.onrender.com',
       linkLabel: 'Visit Live EduBTOP Portal'
     },
+    jobtracker: {
+      index: '02 / CLOUD & DOCKER · AWS 3-TIER',
+      title: 'Job Application Tracker',
+      tech: ['React 19 & Vite', 'Tailwind CSS v4', 'Node.js 22 / Express 5', 'MySQL 8 (AWS RDS)', 'Docker & Nginx', 'AWS (EC2, S3, CloudFront, IAM)', 'GitHub Actions CI/CD', 'Vitest'],
+      duties: [
+        'Built a full-stack job application pipeline tracker with 5-stage Kanban & sortable Table views (Wishlist, Applied, Interview, Offer, Rejected), drag-and-drop, search/filter/sort, media attachments, JSON/CSV import & export, and light/dark Editorial Stationery themes.',
+        'Containerized the entire stack with multi-stage Dockerfiles (Nginx frontend + Node 22 Alpine Express API + MySQL 8) and Docker Compose for reproducible local and cloud environments.',
+        'Deployed a production 3-tier AWS architecture: React UI served via Amazon CloudFront HTTPS edge backed by private S3 (OAC), Dockerized Express API on AWS EC2 (Ubuntu) behind Nginx reverse proxy, and isolated Amazon RDS MySQL 8 accepting TLS-only port 3306 traffic exclusively from the EC2 Security Group.',
+        'Secured file attachments in a private S3 media bucket accessed via a least-privilege EC2 IAM Role (zero hardcoded AWS credentials) and served through 5-minute presigned URLs.',
+        'Automated CI/CD via GitHub Actions to run frontend and backend Vitest suites, build the production frontend bundle, sync to S3, and invalidate CloudFront on every push to main.'
+      ],
+      link: 'https://d33qbhjpotb6at.cloudfront.net',
+      linkLabel: 'Visit Live AWS Demo',
+      secondaryLink: 'https://github.com/AqilMizwar62/job_application_tracker.git',
+      secondaryLinkLabel: 'View Repository on GitHub'
+    },
     btopweb: {
-      index: '02 / INTERNSHIP · BTOP WELLNESS',
+      index: '03 / INTERNSHIP · BTOP WELLNESS',
       title: 'BTOP Wellness Corporate Service Catalogue',
       tech: ['HTML5', 'Tailwind CSS', 'Modular Vanilla JS', 'Cloudflare Pages', 'GitHub CI/CD', 'WCAG AA'],
       duties: [
@@ -151,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link: ''
     },
     leafsense: {
-      index: '03 / FINAL YEAR PROJECT',
+      index: '04 / FINAL YEAR PROJECT',
       title: 'LeafSense — Plant Disease Detection',
       tech: ['Python (PyTorch, FastAPI)', 'Java (JSP, Servlets)', 'MySQL', 'Groq API (Llama 3)'],
       duties: [
@@ -162,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link: ''
     },
     pulseon: {
-      index: '04 / IOT MONITORING SYSTEM',
+      index: '05 / IOT MONITORING SYSTEM',
       title: 'PulseOn — Wind & Environmental Monitoring',
       tech: ['Python', 'ThingSpeak', 'Raspberry Pi Pico', 'DHT22 Sensor', 'Carbon Monoxide Sensor'],
       duties: [
@@ -172,7 +188,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link: ''
     },
     hotel: {
-      index: '05 / FULL-STACK PLATFORM',
+      index: '06 / FULL-STACK PLATFORM',
       title: 'Hotel Management System',
       tech: ['Node.js', 'Express.js', 'MySQL', 'WebSockets', 'HTML / CSS / JS'],
       duties: [
@@ -184,7 +200,7 @@ document.addEventListener('DOMContentLoaded', () => {
       linkLabel: 'View Repository on GitHub'
     },
     fitalchemy: {
-      index: '06 / FITNESS & NUTRITION',
+      index: '07 / FITNESS & NUTRITION',
       title: 'FitAlchemy',
       tech: ['Node.js', 'Express.js', 'MySQL', 'HTML / CSS / JS', 'wger API', 'Spoonacular API'],
       duties: [
@@ -195,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
       linkLabel: 'View Repository on GitHub'
     },
     agritrack: {
-      index: '07 / AGRICULTURAL WEB APP',
+      index: '08 / AGRICULTURAL WEB APP',
       title: 'AgriTrack',
       tech: ['Java (Servlets, JSP, JSTL)', 'MySQL', 'HTML / CSS', 'JavaScript'],
       duties: [
@@ -206,7 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
       linkLabel: 'View Repository on GitHub'
     },
     dobidemo: {
-      index: '08 / QUALITY ASSURANCE',
+      index: '09 / QUALITY ASSURANCE',
       title: 'DobiDemo System',
       tech: ['IntelliJ IDEA', 'Automated Test Scripts', 'STP', 'STD'],
       duties: [
@@ -216,25 +232,6 @@ document.addEventListener('DOMContentLoaded', () => {
       link: ''
     }
   };
-
-  const filterBtns = document.querySelectorAll('[data-filter]');
-  const projectCards = document.querySelectorAll('.project-card');
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const filter = btn.dataset.filter;
-      filterBtns.forEach((b) => {
-        const isActive = b === btn;
-        b.classList.toggle('active', isActive);
-        b.setAttribute('aria-selected', String(isActive));
-      });
-
-      projectCards.forEach((card) => {
-        const match = filter === 'all' || card.dataset.category === filter;
-        card.classList.toggle('is-hidden', !match);
-      });
-    });
-  });
 
   // Shared Modal Controls
   const allModals = document.querySelectorAll('[data-modal]');
@@ -293,13 +290,28 @@ document.addEventListener('DOMContentLoaded', () => {
       const footerEl = projectModal.querySelector('[data-pm-footer]');
       const linkEl = projectModal.querySelector('[data-pm-link]');
       const linkLabelEl = projectModal.querySelector('[data-pm-link-label]');
+      const secondaryLinkEl = projectModal.querySelector('[data-pm-secondary-link]');
+      const secondaryLabelEl = projectModal.querySelector('[data-pm-secondary-label]');
       if (data.link) {
         linkEl.href = data.link;
         if (linkLabelEl) linkLabelEl.textContent = data.linkLabel || 'View Repository on GitHub';
-        if (footerEl) footerEl.style.display = '';
+        linkEl.style.display = '';
       } else {
         linkEl.removeAttribute('href');
-        if (footerEl) footerEl.style.display = 'none';
+        linkEl.style.display = 'none';
+      }
+      if (secondaryLinkEl) {
+        if (data.secondaryLink) {
+          secondaryLinkEl.href = data.secondaryLink;
+          if (secondaryLabelEl) secondaryLabelEl.textContent = data.secondaryLinkLabel || 'View Repository on GitHub';
+          secondaryLinkEl.style.display = '';
+        } else {
+          secondaryLinkEl.removeAttribute('href');
+          secondaryLinkEl.style.display = 'none';
+        }
+      }
+      if (footerEl) {
+        footerEl.style.display = (data.link || data.secondaryLink) ? '' : 'none';
       }
 
       const techList = projectModal.querySelector('[data-pm-tech]');

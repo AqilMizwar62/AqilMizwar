@@ -250,7 +250,7 @@
               </p>
               <p>
                 During my internship, I architected, deployed, and maintained live web systems from scratch, including
-                <strong>EduBTOP</strong> (a 3-tier React + Node.js/Express + Aiven MySQL + Cloudflare R2 learning
+                <strong>EduBTOP</strong> (a 3-tier React + Node.js/Express + TiDB Cloud (MySQL) + Cloudflare R2 learning
                 platform actively used by SPM students and teachers) and the bilingual <strong>BTOP Wellness</strong>
                 service catalogue on Cloudflare Pages. I am now looking for full-time opportunities in
                 <strong>Software Engineering</strong>, <strong>Quality Assurance</strong>, or
@@ -272,13 +272,11 @@
                 </div>
                 <p class="edu-meta">Kubang Kerian, Kelantan &middot; HRDC-Certified Training &amp; Wellness Provider</p>
                 <ul class="exp-bullets">
-                  <li>Built and deployed <strong>EduBTOP LMS</strong> (React + Vite SPA, Node.js/Express MVC, Aiven
-                    MySQL, Cloudflare R2 proxy, Render CI/CD) supporting students, teachers, and admins with verified
+                  <li>Built and deployed <strong>EduBTOP LMS</strong> (React + Vite SPA, Node.js/Express MVC, TiDB
+                    Cloud (MySQL), Cloudflare R2 proxy, Render CI/CD) supporting students, teachers, and admins with verified
                     2-condition attendance, multi-format quizzes, and Excel/A4 PDF reporting.</li>
                   <li>Developed the bilingual (EN | BM) <strong>BTOP Wellness</strong> corporate website with Tailwind
                     CSS, modular Vanilla JS, WCAG AA contrast verification, and Cloudflare Pages CI/CD deployment.</li>
-                  <li>Led 13/13 functional UAT testing, authored visual user manuals, and facilitated BEST 3.0
-                    workshops and on-site school handovers.</li>
                 </ul>
               </div>
             </div>
@@ -315,12 +313,12 @@
                 <div class="skill-group">
                   <span class="skill-cat">Cloud &amp; Data</span>
                   <ul class="tech-list">
-                    <li>MySQL (Aiven)</li>
-                    <li>Cloudflare R2 &amp; Pages</li>
-                    <li>Render CI/CD</li>
-                    <li>AWS Fundamentals</li>
+                    <li>AWS (EC2, RDS, S3, CloudFront, IAM)</li>
                     <li>Docker &amp; Kubernetes</li>
-                    <li>Git &amp; GitHub</li>
+                    <li>MySQL (AWS RDS &amp; TiDB Cloud)</li>
+                    <li>Cloudflare R2 &amp; Pages</li>
+                    <li>GitHub Actions &amp; Render CI/CD</li>
+                    <li>Nginx &amp; Git</li>
                   </ul>
                 </div>
                 <div class="skill-group">
@@ -377,8 +375,9 @@
                   </button>
                   <div class="accordion-panel">
                     <div class="accordion-panel-inner">
-                      <p>Designing and deploying 3-tier MVC web applications with React, Node.js/Express, Aiven MySQL,
-                        Cloudflare R2/Pages, Render CI/CD, and Docker containerization.</p>
+                      <p>Designing and deploying 3-tier MVC web applications with React, Node.js/Express, Docker &amp;
+                        Nginx, AWS (EC2, RDS MySQL, S3, CloudFront, IAM), Cloudflare R2/Pages, and GitHub Actions
+                        CI/CD.</p>
                     </div>
                   </div>
                 </div>
@@ -471,24 +470,11 @@
             <span class="section-index">02 / PROJECT EXPERIENCE</span>
             <h2 class="section-heading">Project <span class="italic-accent">Experience</span></h2>
           </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab"
-              aria-selected="true">All</button>
-            <button type="button" class="filter-btn" data-filter="internship" role="tab"
-              aria-selected="false">Internship (BTOP)</button>
-            <button type="button" class="filter-btn" data-filter="ai-iot" role="tab"
-              aria-selected="false">AI &amp; IoT</button>
-            <button type="button" class="filter-btn" data-filter="fullstack" role="tab"
-              aria-selected="false">Full-Stack</button>
-            <button type="button" class="filter-btn" data-filter="qa" role="tab"
-              aria-selected="false">QA</button>
-          </div>
         </div>
 
         <p class="section-lead" data-reveal>
           Production software delivered during my internship at BTOP Wellness Sdn. Bhd. — led by EduBTOP LMS — alongside
-          full-stack platforms, AI computer vision, IoT hardware, and QA automation work.
+          AWS &amp; Docker cloud deployments, full-stack platforms, AI computer vision, IoT hardware, and QA automation.
         </p>
 
         <div class="projects-grid" data-projects-grid>
@@ -535,15 +521,15 @@
 
               <p class="project-desc">
                 Built and deployed BTOP Wellness's 3-tier online learning platform for BEST 3.0 SPM students, teachers
-                (Akademi Guru), and admins. Migrated to React + Vite SPA on top of an Express MVC backend, Aiven MySQL,
-                and Cloudflare R2 proxy with 2-condition verified attendance, PDF.js canvas viewer, multi-format
+                (Akademi Guru), and admins. Migrated to React + Vite SPA on top of an Express MVC backend, TiDB Cloud
+                (MySQL), and Cloudflare R2 proxy with 2-condition verified attendance, PDF.js canvas viewer, multi-format
                 quizzes, and Excel/A4 PDF reporting.
               </p>
 
               <ul class="tech-list" aria-label="Tech stack">
                 <li>React &amp; Vite</li>
                 <li>Node.js / Express MVC</li>
-                <li>Aiven MySQL</li>
+                <li>TiDB Cloud (MySQL)</li>
                 <li>Cloudflare R2</li>
                 <li>Render CI/CD</li>
                 <li>PDF.js &amp; Docker</li>
@@ -566,7 +552,101 @@
             </div>
           </article>
 
-          <!-- Project 02: BTOP Wellness Corporate Website (Internship) -->
+          <!-- Project 02: Job Application Tracker (AWS 3-Tier & Docker) -->
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-visual visual-jobtracker" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="jobTrackerGlow" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.26" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#jobTrackerGlow)" />
+                <!-- CloudFront Edge -> S3 UI / EC2 Docker API -> RDS MySQL + Private S3 -->
+                <rect x="44" y="106" width="84" height="68" rx="4" stroke="var(--accent)" stroke-opacity="0.8"
+                  stroke-width="1.3" />
+                <circle cx="86" cy="140" r="14" stroke="var(--accent)" stroke-opacity="0.6" />
+                <circle cx="86" cy="140" r="4" fill="var(--accent)" />
+
+                <path d="M128 124H186M128 156H186" stroke="var(--accent)" stroke-opacity="0.55"
+                  stroke-dasharray="4 4" />
+
+                <rect x="186" y="64" width="112" height="58" rx="4" stroke="currentColor" stroke-opacity="0.24" />
+                <rect x="200" y="80" width="52" height="7" rx="2" fill="currentColor" fill-opacity="0.32" />
+                <rect x="200" y="96" width="82" height="6" rx="2" fill="currentColor" fill-opacity="0.16" />
+
+                <rect x="186" y="154" width="112" height="68" rx="4" stroke="var(--accent)" stroke-opacity="0.68"
+                  stroke-width="1.2" />
+                <rect x="200" y="170" width="60" height="7" rx="2" fill="var(--accent)" fill-opacity="0.85" />
+                <rect x="200" y="186" width="84" height="6" rx="2" fill="currentColor" fill-opacity="0.2" />
+                <rect x="200" y="200" width="66" height="6" rx="2" fill="currentColor" fill-opacity="0.15" />
+
+                <path d="M298 176H348M298 198H348" stroke="var(--accent)" stroke-opacity="0.6" />
+
+                <rect x="348" y="88" width="88" height="52" rx="4" stroke="currentColor" stroke-opacity="0.24" />
+                <circle cx="392" cy="114" r="10" stroke="var(--accent)" stroke-opacity="0.55" />
+
+                <rect x="348" y="162" width="88" height="56" rx="4" stroke="currentColor" stroke-opacity="0.26" />
+                <ellipse cx="392" cy="180" rx="20" ry="6" stroke="var(--accent)" stroke-opacity="0.7" />
+                <path d="M372 180V200C372 203.3 381 206 392 206C403 206 412 203.3 412 200V180" stroke="var(--accent)"
+                  stroke-opacity="0.7" />
+              </svg>
+              <span class="visual-tag">AWS 3-Tier &middot; Docker &middot; GitHub Actions</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">02 &middot; CLOUD &amp; DOCKER</span>
+                <span class="project-type">AWS 3-Tier Full-Stack</span>
+              </div>
+
+              <h3 class="project-title">Job Application Tracker</h3>
+
+              <p class="project-desc">
+                Full-stack Kanban &amp; Table job pipeline tracker containerized with Docker &amp; Nginx and deployed on
+                AWS (CloudFront HTTPS, private S3 OAC &amp; presigned media via EC2 IAM Role, EC2 Ubuntu API, isolated
+                RDS MySQL 8) with automated GitHub Actions CI/CD &amp; Vitest suites.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>React 19 &amp; Vite</li>
+                <li>Express 5 &amp; MySQL 8</li>
+                <li>Docker &amp; Nginx</li>
+                <li>AWS (EC2, RDS, S3, CloudFront, IAM)</li>
+                <li>GitHub Actions &amp; Vitest</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="jobtracker">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <div class="project-links-group">
+                  <a href="https://d33qbhjpotb6at.cloudfront.net" target="_blank" rel="noopener noreferrer"
+                    class="btn-icon-link">
+                    <span>Live Demo</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/AqilMizwar62/job_application_tracker.git" target="_blank"
+                    rel="noopener noreferrer" class="btn-icon-link">
+                    <span>GitHub</span>
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: BTOP Wellness Corporate Website (Internship) -->
           <article class="project-card" data-category="internship" data-reveal>
             <div class="project-visual visual-btopweb" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -591,7 +671,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">02</span>
+                <span class="project-num">03</span>
                 <span class="project-type">Bilingual Corporate Site</span>
               </div>
 
@@ -620,7 +700,7 @@
             </div>
           </article>
 
-          <!-- Project 03: LeafSense (Final Year Project) -->
+          <!-- Project 04: LeafSense (Final Year Project) -->
           <article class="project-card" data-category="ai-iot" data-reveal>
             <div class="project-visual visual-leafsense" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -645,7 +725,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">03</span>
+                <span class="project-num">04</span>
                 <span class="project-type">AI &amp; Computer Vision</span>
               </div>
 
@@ -674,7 +754,7 @@
             </div>
           </article>
 
-          <!-- Project 04: PulseOn (IoT) -->
+          <!-- Project 05: PulseOn (IoT) -->
           <article class="project-card" data-category="ai-iot" data-reveal>
             <div class="project-visual visual-pulseon" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -697,7 +777,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">04</span>
+                <span class="project-num">05</span>
                 <span class="project-type">IoT Weather Station</span>
               </div>
 
@@ -725,7 +805,7 @@
             </div>
           </article>
 
-          <!-- Project 05: Hotel Management System -->
+          <!-- Project 06: Hotel Management System -->
           <article class="project-card" data-category="fullstack" data-reveal>
             <div class="project-visual visual-hotel" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -751,7 +831,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">05</span>
+                <span class="project-num">06</span>
                 <span class="project-type">Full-Stack Platform</span>
               </div>
 
@@ -787,7 +867,7 @@
             </div>
           </article>
 
-          <!-- Project 06: FitAlchemy -->
+          <!-- Project 07: FitAlchemy -->
           <article class="project-card" data-category="fullstack" data-reveal>
             <div class="project-visual visual-fit" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -810,7 +890,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">06</span>
+                <span class="project-num">07</span>
                 <span class="project-type">Fitness &amp; Nutrition</span>
               </div>
 
@@ -846,7 +926,7 @@
             </div>
           </article>
 
-          <!-- Project 07: AgriTrack -->
+          <!-- Project 08: AgriTrack -->
           <article class="project-card" data-category="fullstack" data-reveal>
             <div class="project-visual visual-agri" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -872,7 +952,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">07</span>
+                <span class="project-num">08</span>
                 <span class="project-type">Agricultural Web App</span>
               </div>
 
@@ -908,7 +988,7 @@
             </div>
           </article>
 
-          <!-- Project 08: DobiDemo QA -->
+          <!-- Project 09: DobiDemo QA -->
           <article class="project-card" data-category="qa" data-reveal>
             <div class="project-visual visual-dobi" aria-hidden="true">
               <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -939,7 +1019,7 @@
 
             <div class="project-body">
               <div class="project-top-row">
-                <span class="project-num">08</span>
+                <span class="project-num">09</span>
                 <span class="project-type">Quality Assurance</span>
               </div>
 
@@ -1218,7 +1298,7 @@
               <p class="cert-ongoing-meta">Forward College &middot; Cloud Engineering Track</p>
             </div>
           </div>
-          <span class="cert-ongoing-tag">05 / ACTIVE TRAINING</span>
+          <span class="cert-ongoing-tag">05 / ACTIVE TRAINING &middot; DEC 2026 &ndash; APR 2027</span>
         </div>
       </div>
     </section>
@@ -1349,6 +1429,14 @@
       <div class="modal-footer" data-pm-footer>
         <a href="#" target="_blank" rel="noopener noreferrer" class="btn-solid" data-pm-link>
           <span data-pm-link-label>View Repository on GitHub</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-outline" data-pm-secondary-link>
+          <span data-pm-secondary-label>View Repository on GitHub</span>
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"></path>

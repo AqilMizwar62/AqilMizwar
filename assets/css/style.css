@@ -738,35 +738,6 @@ ol {
    SECTION 02: PROJECT EXPERIENCE
    ========================================================================== */
 
-.filter-bar {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 4px;
-  border: 1px solid var(--border);
-  border-radius: 2px;
-  background-color: var(--bg-elevated);
-}
-
-.filter-btn {
-  padding: 8px 16px;
-  font-size: 0.82rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  border-radius: 2px;
-  transition: color var(--dur-fast) ease, background-color var(--dur-fast) ease;
-}
-
-.filter-btn:hover {
-  color: var(--text-primary);
-}
-
-.filter-btn.active {
-  background-color: var(--text-primary);
-  color: var(--bg);
-}
-
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -791,10 +762,6 @@ ol {
   border-color: var(--border-strong);
   box-shadow: var(--card-shadow);
   transform: translateY(-4px);
-}
-
-.project-card.is-hidden {
-  display: none;
 }
 
 .project-card--featured {
@@ -917,7 +884,15 @@ ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.project-links-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
 }
 
 .btn-text {
@@ -1840,6 +1815,10 @@ ol {
 .modal-footer {
   padding-top: 20px;
   border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .modal-backdrop--lightbox {
