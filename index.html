@@ -1,472 +1,1437 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>Aqil Mizwar | Software Engineering Graduate</title>
+  <meta name="description"
+    content="Portfolio of Aqil Mizwar, Software Engineering graduate from Universiti Malaysia Terengganu with full-stack, QA, and cloud deployment experience at BTOP Wellness Sdn. Bhd.">
 
-  <!--
-    - favicon
-  -->
+  <!-- Favicon -->
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
+  <!-- Fonts: Plus Jakarta Sans + Instrument Serif Italic + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body>
+  <!-- Subtle Editorial Grain Texture -->
+  <div class="grain-overlay" aria-hidden="true"></div>
 
-  <!--
-    - #MAIN
-  -->
+  <!-- =========================================================
+       HEADER / NAVIGATION
+  ========================================================== -->
+  <header class="site-header" data-header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mark" aria-label="Aqil Mizwar home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Aqil Mizwar</span>
+      </a>
 
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Aqil Mizwar</h1>
-
-          <p class="title">Software Engineer Student</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-  <li class="contact-item">
-    <div class="icon-box">
-      <ion-icon name="mail-outline"></ion-icon>
-    </div>
-    <div class="contact-info">
-      <p class="contact-title">Email</p>
-      <a href="mailto:aqilmizwar42@gmail.com" class="contact-link">aqilmizwar42@gmail.com</a>
-    </div>
-  </li>
-
-  <li class="contact-item">
-    <div class="icon-box">
-      <ion-icon name="phone-portrait-outline"></ion-icon>
-    </div>
-    <div class="contact-info">
-      <p class="contact-title">Phone</p>
-      <a href="tel:+601121634293" class="contact-link">+6011-21634293</a>
-    </div>
-  </li>
-
-  <li class="contact-item">
-    <div class="icon-box">
-      <ion-icon name="calendar-outline"></ion-icon>
-    </div>
-    <div class="contact-info">
-      <p class="contact-title">Birthday</p>
-      <time datetime="2004-03-15">March 15, 2004</time>
-    </div>
-  </li>
-
-  <li class="contact-item">
-    <div class="icon-box">
-      <ion-icon name="location-outline"></ion-icon>
-    </div>
-    <div class="contact-info">
-      <p class="contact-title">Location</p>
-      <address>Kota Bharu, Kelantan</address>
-    </div>
-  </li>
-
-</ul>
-
-      </div>
-
-    </aside>
-
-
-     <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" data-nav-section="about">About Me</a></li>
+          <li><a href="#projects" class="nav-link" data-nav-section="projects">Project Experience</a></li>
+          <li><a href="#certifications" class="nav-link" data-nav-section="certifications">Certifications</a></li>
+          <li><a href="#resume" class="nav-link" data-nav-section="resume">Resume</a></li>
         </ul>
 
+        <div class="nav-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme"
+            title="Toggle Dark / Light theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+
+          <a href="#contact" class="btn-outline">
+            <span>Get in touch</span>
+            <svg class="arrow-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
       </nav>
 
-      <!--
-        - #ABOUT
-      -->
+      <!-- Mobile Controls -->
+      <div class="mobile-controls">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme"
+          title="Toggle Dark / Light theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
 
-      <article class="about  active" data-page="about">
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Open navigation menu">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link" data-mobile-link><span class="idx">01</span> About Me</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-mobile-link><span class="idx">02</span> Project
+              Experience</a></li>
+          <li><a href="#certifications" class="mobile-nav-link" data-mobile-link><span class="idx">03</span>
+              Certifications</a></li>
+          <li><a href="#resume" class="mobile-nav-link" data-mobile-link><span class="idx">04</span> Resume</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-mobile-link><span class="idx">05</span> Get in touch</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p>Kota Bharu, Kelantan</p>
+        <a href="mailto:aqilmizwar42@gmail.com">aqilmizwar42@gmail.com</a>
+      </div>
+    </div>
+  </div>
 
-        <section class="about-text">
-          <p>
-            I am a final-year Software Engineering student at Universiti Malaysia Terengganu, with a strong passion for software development and a commitment to continuous learning. 
-            Im looking for an internship opportunity to apply my academic knowledge and gain practical experience in the field of software engineering.
+  <!-- =========================================================
+       MAIN CONTENT
+  ========================================================== -->
+  <main id="top">
+
+    <!-- =======================================================
+         HERO: 3-COLUMN EDITORIAL ARCH COMPOSITION
+    ======================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+
+        <!-- Left Editorial Identity -->
+        <div class="hero-left">
+          <h1 class="hero-name">
+            <span class="line-mask"><span class="line-inner hero-first">Aqil</span></span>
+            <span class="line-mask"><span class="line-inner hero-last">Mizwar</span></span>
+          </h1>
+        </div>
+
+        <!-- Center Iconic Editorial Arch Frame -->
+        <div class="hero-center">
+          <div class="arch-stage">
+            <div class="arch-halo" aria-hidden="true"></div>
+            <figure class="arch-frame">
+              <img src="./assets/images/me.jpeg" alt="Aqil Mizwar" class="arch-photo" width="1824" height="2354"
+                fetchpriority="high">
+              <div class="arch-vignette" aria-hidden="true"></div>
+              <div class="arch-inner-stroke" aria-hidden="true"></div>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Right Editorial Role -->
+        <div class="hero-right">
+          <p class="hero-role">
+            <span class="line-mask"><span class="line-inner role-sans">Software</span></span>
+            <span class="line-mask"><span class="line-inner role-sans">Engineering</span></span>
+            <span class="line-mask"><span class="line-inner role-serif">Graduate</span></span>
           </p>
+        </div>
 
-          <p>
-            I have a solid foundation in programming languages such as Java, HTML, CSS, and JavaScript, and I am eager to contribute my skills to real-world projects.
-          </p>
-        </section>
+      </div>
+    </section>
 
 
-        <!--
-          - service
-        -->
+    <!-- =======================================================
+         SECTION 01: ABOUT ME, EXPERIENCE, SKILLS, CERTS & REFERENCES
+    ======================================================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-title-group">
+            <span class="section-index">01 / ABOUT ME</span>
+            <h2 class="section-heading">About <span class="italic-accent">Me</span></h2>
+          </div>
+        </div>
 
-        <section class="service">
+        <div class="about-layout">
+          <!-- Left Sticky Editorial Summary & Facts -->
+          <div class="about-aside" data-reveal>
+            <p class="editorial-statement">
+              Software Engineering graduate building <span class="italic-accent">live cloud software</span> across
+              full-stack web, QA, and cloud platforms.
+            </p>
 
-          <h3 class="h3 service-title">Relevant Coursework</h3>
+            <dl class="facts-list">
+              <div class="fact-row">
+                <dt>Status</dt>
+                <dd>Open to Full-Time Roles</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Focus</dt>
+                <dd>Software Engineering &middot; QA &middot; Cloud</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Internship</dt>
+                <dd>BTOP Wellness Sdn. Bhd.</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Degree</dt>
+                <dd>BSc (Hons) Software Engineering, UMT</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Location</dt>
+                <dd>Kota Bharu, Kelantan</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Email</dt>
+                <dd>
+                  <button type="button" class="copy-inline" data-copy-email="aqilmizwar42@gmail.com"
+                    title="Click to copy email">
+                    <span>aqilmizwar42@gmail.com</span>
+                    <span class="copy-badge" data-copy-feedback>Copy</span>
+                  </button>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+601121634293" class="inline-link">+6011-21634293</a></dd>
+              </div>
+              <div class="fact-row">
+                <dt>LinkedIn</dt>
+                <dd>
+                  <a href="https://www.linkedin.com/in/aqil-mizwar-567b15299" target="_blank"
+                    rel="noopener noreferrer" class="inline-link">aqil-mizwar &#8599;</a>
+                </dd>
+              </div>
+            </dl>
+          </div>
 
-          <ul class="service-list">
+          <!-- Right Column: Bio, Experience, Skills, Certs, Education & References -->
+          <div class="about-main">
+            <div class="bio-prose" data-reveal>
+              <p>
+                I am Aqil Mizwar, a Software Engineering graduate from Universiti Malaysia Terengganu with real-world
+                delivery experience as a Software Developer Intern at <strong>BTOP Wellness Sdn. Bhd.</strong> in
+                Kubang Kerian, Kelantan.
+              </p>
+              <p>
+                During my internship, I architected, deployed, and maintained live web systems from scratch, including
+                <strong>EduBTOP</strong> (a 3-tier React + Node.js/Express + Aiven MySQL + Cloudflare R2 learning
+                platform actively used by SPM students and teachers) and the bilingual <strong>BTOP Wellness</strong>
+                service catalogue on Cloudflare Pages. I am now looking for full-time opportunities in
+                <strong>Software Engineering</strong>, <strong>Quality Assurance</strong>, or
+                <strong>Cloud Computing</strong>.
+              </p>
+            </div>
 
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="design icon" width="40">
+            <!-- Industry Experience -->
+            <div class="experience-block" data-reveal>
+              <div class="sub-header">
+                <h3 class="sub-heading">Industry Experience</h3>
+                <span class="sub-count">6 Months</span>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web Application</h4>
+              <div class="exp-card">
+                <div class="edu-top">
+                  <strong class="edu-degree">Software Developer Intern &middot; BTOP Wellness Sdn. Bhd.</strong>
+                  <span class="edu-date">Jul 2026 &ndash; Jan 2027</span>
+                </div>
+                <p class="edu-meta">Kubang Kerian, Kelantan &middot; HRDC-Certified Training &amp; Wellness Provider</p>
+                <ul class="exp-bullets">
+                  <li>Built and deployed <strong>EduBTOP LMS</strong> (React + Vite SPA, Node.js/Express MVC, Aiven
+                    MySQL, Cloudflare R2 proxy, Render CI/CD) supporting students, teachers, and admins with verified
+                    2-condition attendance, multi-format quizzes, and Excel/A4 PDF reporting.</li>
+                  <li>Developed the bilingual (EN | BM) <strong>BTOP Wellness</strong> corporate website with Tailwind
+                    CSS, modular Vanilla JS, WCAG AA contrast verification, and Cloudflare Pages CI/CD deployment.</li>
+                  <li>Led 13/13 functional UAT testing, authored visual user manuals, and facilitated BEST 3.0
+                    workshops and on-site school handovers.</li>
+                </ul>
+              </div>
+            </div>
 
-                <p class="service-item-text">
-                  Development of web applications using HTML, CSS, and JavaScript, with a focus on responsive design and user experience.
-                </p>
+            <!-- Technical Stack -->
+            <div class="skills-block" data-reveal>
+              <div class="sub-header">
+                <h3 class="sub-heading">Technical Stack</h3>
+                <span class="sub-count">Production &amp; Academic</span>
               </div>
 
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Database</h4>
-
-                <p class="service-item-text">
-                  Design and implementation of relational databases using MySQL, including data modeling and SQL query optimization.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="mobile app icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Software Requirements</h4>
-
-                <p class="service-item-text">
-                  Analysis and documentation of software requirements, including use case modeling and requirement specification.
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Software Testing</h4>
-
-                <p class="service-item-text">
-                   Software Test Plan (STP), Software Testing Description (STD) for software testing and quality assurance.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-        <!--
-          - Project Experiences
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">Project Experiences</h3>
-
-          <p class="about-text">During my studies, I have developed several projects by applying 
-            academic knowledge such as HTML, CSS, and JavaScript.
-          </p>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">
-                  <a href="https://github.com/AqilMizwar62/Hotel-Management-System.git" target="_blank" rel="noopener noreferrer">Hotel Management System</a>
-                </h4>
-
-                <div class="service-item-text">
-                  <p><b>Tech Stack:</b> Node.js, Express.js, MySQL, HTML/CSS/JS</p>
-                  <ul class="project-duties">
-                    <li>Developed a full-stack web platform for hotel staff to streamline room management, booking approvals, and sales tracking.</li>
-                    <li>Developed a system for multi-image room management (CRUD), booking payment verification, and dynamic sales and revenue tracking.</li>
-                    <li>The system features real-time updates via WebSockets and allows for managing room availability statuses.  </li>
+              <div class="skills-groups">
+                <div class="skill-group">
+                  <span class="skill-cat">Languages</span>
+                  <ul class="tech-list">
+                    <li>JavaScript (ES6+)</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>SQL</li>
+                    <li>HTML5 / CSS3</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <span class="skill-cat">Frameworks &amp; AI</span>
+                  <ul class="tech-list">
+                    <li>React &amp; Vite</li>
+                    <li>Node.js &amp; Express.js</li>
+                    <li>Tailwind CSS</li>
+                    <li>FastAPI</li>
+                    <li>PyTorch</li>
+                    <li>Java Servlets / JSP</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <span class="skill-cat">Cloud &amp; Data</span>
+                  <ul class="tech-list">
+                    <li>MySQL (Aiven)</li>
+                    <li>Cloudflare R2 &amp; Pages</li>
+                    <li>Render CI/CD</li>
+                    <li>AWS Fundamentals</li>
+                    <li>Docker &amp; Kubernetes</li>
+                    <li>Git &amp; GitHub</li>
+                  </ul>
+                </div>
+                <div class="skill-group">
+                  <span class="skill-cat">QA &amp; Embedded</span>
+                  <ul class="tech-list">
+                    <li>UAT &amp; Automated Testing</li>
+                    <li>STP / STD Documentation</li>
+                    <li>WCAG AA Auditing</li>
+                    <li>WebSockets</li>
+                    <li>Raspberry Pi Pico / IoT</li>
                   </ul>
                 </div>
               </div>
-            </li>
+            </div>
 
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+            <!-- Education -->
+            <div class="education-block" data-reveal>
+              <div class="sub-header">
+                <h3 class="sub-heading">Education</h3>
+                <span class="sub-count">UMT</span>
               </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">
-                  <a href="https://github.com/AqilMizwar62/FitAlchemy.git" target="_blank" rel="noopener noreferrer">FitAlchemy</a>
-                </h4>
+              <ul class="edu-list">
+                <li class="edu-item">
+                  <div class="edu-top">
+                    <strong class="edu-degree">Bachelor of Computer Science (Software Engineering) with Honours</strong>
+                    <span class="edu-date">2023 &ndash; 2027</span>
+                  </div>
+                  <p class="edu-meta">Universiti Malaysia Terengganu &middot; CGPA 3.43 / 4.00</p>
+                </li>
+                <li class="edu-item">
+                  <div class="edu-top">
+                    <strong class="edu-degree">Foundation of STEM</strong>
+                    <span class="edu-date">2022 &ndash; 2023</span>
+                  </div>
+                  <p class="edu-meta">Universiti Malaysia Terengganu &middot; CGPA 3.50 / 4.00</p>
+                </li>
+              </ul>
+            </div>
 
-                <div class="service-item-text">
-                  <p><b>Tech Stack:</b> Node.js, Express.js, MySQL, HTML/CSS/JS, wger API, Spoonacular API</p>
-                  <ul class="project-duties">
-                    <li>Developed a full-stack web application to serve as a comprehensive platform for personal fitness and nutrition tracking.</li>
-                    <li>Integrated multiple external APIs (wger for exercises, Spoonacular for recipes) to provide dynamic content, and enabled users to create and save personalized workout routines and meal plans to a MySQL database.</li>
-                  </ul>
-                </div>
+            <!-- Core Focus Areas Accordion -->
+            <div class="coursework-block" data-reveal>
+              <div class="sub-header">
+                <h3 class="sub-heading">Core Focus Areas</h3>
+                <span class="sub-count">04 Pillars</span>
               </div>
-            </li>
-                        <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">
-                  <a href="https://github.com/AqilMizwar62/AgriTrack.git" target="_blank" rel="noopener noreferrer">AgriTrack</a>
-                </h4>
-
-                <div class="service-item-text">
-                  <p><b>Tech Stack:</b>Java (Servlets, JSP, JSTL), MySQL, HTML/CSS, JavaScript</p>
-                  <ul class="project-duties">
-                    <li>Developed a full-stack web application for farmers to manage agricultural operations.</li>
-                    <li>Implemented complete CRUD functionality for crop tracking with photo uploads, and a dynamic harvest scheduling system to plan and monitor farming activities.</li>
-                  </ul>
-                </div>
-              </div>
-            </li>
-          </ul>
-        </section>
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">References</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Mohd Roslan bin Che Ali</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Relationship: Father<br>
-                    Contact: +6013-9825355<br>
-                  </p>
+              <div class="accordion-list" data-accordion>
+                <div class="accordion-item active">
+                  <button type="button" class="accordion-trigger" aria-expanded="true">
+                    <span class="acc-num">01</span>
+                    <span class="acc-title">Full-Stack Web &amp; Cloud Deployment</span>
+                    <span class="acc-icon" aria-hidden="true"></span>
+                  </button>
+                  <div class="accordion-panel">
+                    <div class="accordion-panel-inner">
+                      <p>Designing and deploying 3-tier MVC web applications with React, Node.js/Express, Aiven MySQL,
+                        Cloudflare R2/Pages, Render CI/CD, and Docker containerization.</p>
+                    </div>
+                  </div>
                 </div>
 
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Habibah binti Mohamed</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Relationship: Mother<br>
-                    Contact: +6018-9754564<br>
-                  </p>
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="acc-num">02</span>
+                    <span class="acc-title">Quality Assurance, UAT &amp; Accessibility</span>
+                    <span class="acc-icon" aria-hidden="true"></span>
+                  </button>
+                  <div class="accordion-panel">
+                    <div class="accordion-panel-inner">
+                      <p>Writing automated test scripts, STP/STD documentation, executing UAT cycles with real end
+                        users, and auditing WCAG AA contrast and cross-viewport responsiveness.</p>
+                    </div>
+                  </div>
                 </div>
 
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Dr. Wiwied Virgiyanti</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Relationship: Final-Year Supervisor<br>
-                    Contact: wiwied.virgiyanti@umt.edu.my<br>
-                  </p>
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="acc-num">03</span>
+                    <span class="acc-title">Applied AI &amp; Computer Vision</span>
+                    <span class="acc-icon" aria-hidden="true"></span>
+                  </button>
+                  <div class="accordion-panel">
+                    <div class="accordion-panel-inner">
+                      <p>Training deep learning pipelines in PyTorch (ResNet-50 with Test Time Augmentation), serving
+                        inference via FastAPI, and integrating LLM APIs (Groq / Llama 3).</p>
+                    </div>
+                  </div>
                 </div>
 
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="acc-num">04</span>
+                    <span class="acc-title">IoT Hardware &amp; Technical Facilitation</span>
+                    <span class="acc-icon" aria-hidden="true"></span>
+                  </button>
+                  <div class="accordion-panel">
+                    <div class="accordion-panel-inner">
+                      <p>Prototyping embedded sensor telemetry systems with Raspberry Pi Pico, Python, and ThingSpeak
+                        alongside on-site technical workshops and user onboarding.</p>
+                    </div>
+                  </div>
+                </div>
               </div>
-            </li>
+            </div>
 
-          </ul>
+            <!-- References (Industrial Supervisor + Mother) -->
+            <div class="references-block" data-reveal>
+              <div class="sub-header">
+                <h3 class="sub-heading">References</h3>
+                <span class="sub-count">02 Contacts</span>
+              </div>
 
-        </section>
+              <ul class="references-grid">
+                <li>
+                  <button type="button" class="ref-card" data-ref-open data-ref-name="Ts. Hj. Rudie Yaakob"
+                    data-ref-role="Industrial Supervisor &middot; BTOP Wellness Sdn. Bhd."
+                    data-ref-contact="Contact available upon request (via aqilmizwar42@gmail.com)"
+                    data-ref-contact-href="mailto:aqilmizwar42@gmail.com?subject=Reference%20Request%20-%20Ts.%20Hj.%20Rudie%20Yaakob">
+                    <span class="ref-role">Industrial Supervisor &middot; BTOP Wellness</span>
+                    <strong class="ref-name">Ts. Hj. Rudie Yaakob</strong>
+                    <span class="ref-contact">BTOP Wellness Sdn. Bhd. &middot; Contact upon request</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="ref-card" data-ref-open data-ref-name="Habibah binti Mohamed"
+                    data-ref-role="Mother" data-ref-contact="+6018-9754564" data-ref-contact-href="tel:+60189754564">
+                    <span class="ref-role">Mother</span>
+                    <strong class="ref-name">Habibah binti Mohamed</strong>
+                    <span class="ref-contact">+6018-9754564</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 
-        <!--
-          - testimonials modal
-        -->
+    <!-- =======================================================
+         SECTION 02: PROJECT EXPERIENCE (EDUBTOP PRIORITIZED #1)
+    ======================================================== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-title-group">
+            <span class="section-index">02 / PROJECT EXPERIENCE</span>
+            <h2 class="section-heading">Project <span class="italic-accent">Experience</span></h2>
+          </div>
 
-        <div class="modal-container" data-modal-container>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab"
+              aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="internship" role="tab"
+              aria-selected="false">Internship (BTOP)</button>
+            <button type="button" class="filter-btn" data-filter="ai-iot" role="tab"
+              aria-selected="false">AI &amp; IoT</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab"
+              aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="qa" role="tab"
+              aria-selected="false">QA</button>
+          </div>
+        </div>
 
-          <div class="overlay" data-overlay></div>
+        <p class="section-lead" data-reveal>
+          Production software delivered during my internship at BTOP Wellness Sdn. Bhd. — led by EduBTOP LMS — alongside
+          full-stack platforms, AI computer vision, IoT hardware, and QA automation work.
+        </p>
 
-          <section class="testimonials-modal">
+        <div class="projects-grid" data-projects-grid>
 
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
+          <!-- Project 01: EDUBTOP LMS (Flagship Internship Project — Prioritized #1) -->
+          <article class="project-card project-card--featured" data-category="internship" data-reveal>
+            <div class="project-visual visual-edubtop" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="edubtopGlow" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.30" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="640" height="380" fill="url(#edubtopGlow)" />
+                <!-- 3-Tier Cloud LMS Diagram Aesthetic -->
+                <rect x="64" y="64" width="236" height="162" rx="4" stroke="currentColor" stroke-opacity="0.24"
+                  stroke-width="1.2" />
+                <rect x="86" y="88" width="96" height="10" rx="2" fill="var(--accent)" fill-opacity="0.88" />
+                <rect x="86" y="112" width="180" height="6" rx="2" fill="currentColor" fill-opacity="0.22" />
+                <rect x="86" y="130" width="146" height="6" rx="2" fill="currentColor" fill-opacity="0.15" />
+                <rect x="86" y="160" width="84" height="42" rx="2" stroke="var(--accent)" stroke-opacity="0.6" />
+                <rect x="182" y="160" width="96" height="42" rx="2" stroke="currentColor" stroke-opacity="0.2" />
+
+                <rect x="336" y="108" width="240" height="202" rx="4" stroke="var(--accent)" stroke-opacity="0.58"
+                  stroke-width="1.2" />
+                <circle cx="456" cy="208" r="58" stroke="currentColor" stroke-opacity="0.18" stroke-dasharray="4 6" />
+                <circle cx="456" cy="208" r="34" stroke="var(--accent)" stroke-opacity="0.72" />
+                <circle cx="456" cy="208" r="6" fill="var(--accent)" />
+                <path d="M300 144H336" stroke="var(--accent)" stroke-opacity="0.75" stroke-dasharray="3 4" />
+                <line x1="64" y1="264" x2="296" y2="264" stroke="currentColor" stroke-opacity="0.18" />
+                <rect x="64" y="280" width="148" height="6" rx="3" fill="var(--accent)" fill-opacity="0.75" />
+              </svg>
+              <span class="visual-tag">BTOP Wellness Internship &middot; 3-Tier Cloud LMS</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">01 &middot; FLAGSHIP INTERNSHIP</span>
+                <span class="project-type">Live Production LMS</span>
+              </div>
+
+              <h3 class="project-title">EduBTOP &mdash; Online Learning Platform</h3>
+
+              <p class="project-desc">
+                Built and deployed BTOP Wellness's 3-tier online learning platform for BEST 3.0 SPM students, teachers
+                (Akademi Guru), and admins. Migrated to React + Vite SPA on top of an Express MVC backend, Aiven MySQL,
+                and Cloudflare R2 proxy with 2-condition verified attendance, PDF.js canvas viewer, multi-format
+                quizzes, and Excel/A4 PDF reporting.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>React &amp; Vite</li>
+                <li>Node.js / Express MVC</li>
+                <li>Aiven MySQL</li>
+                <li>Cloudflare R2</li>
+                <li>Render CI/CD</li>
+                <li>PDF.js &amp; Docker</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="edubtop">
+                  <span>Full architecture &amp; highlights</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://edu-btop.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-icon-link">
+                  <span>Live Portal</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: BTOP Wellness Corporate Website (Internship) -->
+          <article class="project-card" data-category="internship" data-reveal>
+            <div class="project-visual visual-btopweb" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="btopWebGlow" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.24" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#btopWebGlow)" />
+                <!-- 4 service pillar grid & EN|BM bilingual framing -->
+                <rect x="52" y="42" width="376" height="36" rx="3" stroke="currentColor" stroke-opacity="0.2" />
+                <rect x="68" y="56" width="82" height="8" rx="2" fill="var(--accent)" />
+                <rect x="360" y="52" width="52" height="16" rx="2" stroke="var(--accent)" stroke-opacity="0.65" />
+                <rect x="52" y="96" width="180" height="66" rx="3" stroke="var(--accent)" stroke-opacity="0.55" />
+                <rect x="248" y="96" width="180" height="66" rx="3" stroke="currentColor" stroke-opacity="0.18" />
+                <rect x="52" y="176" width="180" height="66" rx="3" stroke="currentColor" stroke-opacity="0.18" />
+                <rect x="248" y="176" width="180" height="66" rx="3" stroke="currentColor" stroke-opacity="0.18" />
+              </svg>
+              <span class="visual-tag">BTOP Wellness Internship &middot; EN | BM</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">02</span>
+                <span class="project-type">Bilingual Corporate Site</span>
+              </div>
+
+              <h3 class="project-title">BTOP Wellness Service Catalogue</h3>
+
+              <p class="project-desc">
+                Public bilingual (EN | BM, 340 localized strings) corporate catalogue covering all four BTOP service
+                pillars with 3D flip cards, WCAG AA contrast verification, and Cloudflare Pages CI/CD deployment.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>HTML5</li>
+                <li>Tailwind CSS</li>
+                <li>Vanilla JS</li>
+                <li>Cloudflare Pages</li>
+                <li>WCAG AA</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="btopweb">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <span class="project-meta-tag">Dec 2026 &middot; BTOP</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: LeafSense (Final Year Project) -->
+          <article class="project-card" data-category="ai-iot" data-reveal>
+            <div class="project-visual visual-leafsense" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="leafGlow" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.24" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#leafGlow)" />
+                <rect x="136" y="42" width="208" height="196" rx="4" stroke="currentColor" stroke-opacity="0.16"
+                  stroke-dasharray="5 5" />
+                <path d="M240 66C190 98 176 154 202 204C224 218 256 218 278 204C304 154 290 98 240 66Z"
+                  stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.8" />
+                <line x1="240" y1="74" x2="240" y2="212" stroke="currentColor" stroke-opacity="0.32" />
+                <path d="M240 124L272 106M240 154L206 136M240 178L274 162" stroke="currentColor" stroke-opacity="0.26" />
+                <circle cx="240" cy="142" r="24" stroke="var(--accent)" stroke-opacity="0.55" />
+                <circle cx="240" cy="142" r="4" fill="var(--accent)" />
+              </svg>
+              <span class="visual-tag">Final Year Project &middot; ResNet-50</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">03</span>
+                <span class="project-type">AI &amp; Computer Vision</span>
+              </div>
+
+              <h3 class="project-title">LeafSense</h3>
+
+              <p class="project-desc">
+                Full-stack AI plant disease detection platform classifying 30 leaf diseases across 5 Malaysian crops
+                using PyTorch ResNet-50 with Test Time Augmentation (TTA) and a Groq Llama 3 treatment chatbot.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>PyTorch (ResNet-50)</li>
+                <li>FastAPI</li>
+                <li>Java (JSP/Servlets)</li>
+                <li>MySQL</li>
+                <li>Groq API (Llama 3)</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="leafsense">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <span class="project-meta-tag">FYP &middot; 2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: PulseOn (IoT) -->
+          <article class="project-card" data-category="ai-iot" data-reveal>
+            <div class="project-visual visual-pulseon" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="pulseGlow" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.2" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#pulseGlow)" />
+                <circle cx="240" cy="140" r="90" stroke="currentColor" stroke-opacity="0.16" />
+                <circle cx="240" cy="140" r="62" stroke="var(--accent)" stroke-opacity="0.45" stroke-dasharray="16 8" />
+                <line x1="240" y1="36" x2="240" y2="244" stroke="currentColor" stroke-opacity="0.15" />
+                <line x1="136" y1="140" x2="344" y2="140" stroke="currentColor" stroke-opacity="0.15" />
+                <polygon points="240,68 252,140 240,126 228,140" fill="var(--accent)" />
+                <circle cx="240" cy="140" r="6" fill="currentColor" />
+              </svg>
+              <span class="visual-tag">IoT Hardware &middot; Telemetry</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">04</span>
+                <span class="project-type">IoT Weather Station</span>
+              </div>
+
+              <h3 class="project-title">PulseOn Weather Station</h3>
+
+              <p class="project-desc">
+                Deployable automated weather station tracking real-time wind direction, ambient temperature, humidity,
+                and carbon monoxide (CO) air quality via Raspberry Pi Pico and ThingSpeak.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>Python</li>
+                <li>ThingSpeak</li>
+                <li>Raspberry Pi Pico</li>
+                <li>DHT22 &amp; CO Sensor</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="pulseon">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <span class="project-meta-tag">Jan 2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05: Hotel Management System -->
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-visual visual-hotel" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="hotelGlow" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.24" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#hotelGlow)" />
+                <path d="M64 232V86C64 62 84 42 108 42H198C222 42 242 62 242 86V232" stroke="currentColor"
+                  stroke-opacity="0.22" stroke-width="1.2" />
+                <path d="M100 232V112C100 94 114 80 132 80H174C192 80 206 94 206 112V232" stroke="var(--accent)"
+                  stroke-opacity="0.65" stroke-width="1.2" />
+                <line x1="36" y1="232" x2="444" y2="232" stroke="currentColor" stroke-opacity="0.2" />
+                <circle cx="348" cy="136" r="64" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="4 6" />
+                <circle cx="348" cy="136" r="40" stroke="var(--accent)" stroke-opacity="0.55" />
+                <circle cx="348" cy="136" r="8" fill="var(--accent)" />
+                <path d="M242 136H284" stroke="var(--accent)" stroke-opacity="0.6" stroke-dasharray="3 4" />
+              </svg>
+              <span class="visual-tag">Real-Time WebSockets &middot; CRUD</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">05</span>
+                <span class="project-type">Full-Stack Platform</span>
+              </div>
+
+              <h3 class="project-title">Hotel Management System</h3>
+
+              <p class="project-desc">
+                Full-stack web platform for hotel staff to manage multi-image room inventory, verify booking payments,
+                broadcast live room availability via WebSockets, and track revenue.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MySQL</li>
+                <li>WebSockets</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="hotel">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://github.com/AqilMizwar62/Hotel-Management-System.git" target="_blank"
+                  rel="noopener noreferrer" class="btn-icon-link">
+                  <span>GitHub</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 06: FitAlchemy -->
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-visual visual-fit" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="fitGlow" cx="50%" cy="50%" r="60%">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#fitGlow)" />
+                <circle cx="240" cy="140" r="96" stroke="currentColor" stroke-opacity="0.14" />
+                <circle cx="240" cy="140" r="68" stroke="var(--accent)" stroke-opacity="0.45" stroke-dasharray="140 60" />
+                <path d="M52 140H150L176 92L210 184L244 108L272 156L294 140H428" stroke="var(--accent)"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="210" cy="184" r="4" fill="currentColor" />
+                <circle cx="244" cy="108" r="4.5" fill="var(--accent)" />
+              </svg>
+              <span class="visual-tag">Multi-API Integration</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">06</span>
+                <span class="project-type">Fitness &amp; Nutrition</span>
+              </div>
+
+              <h3 class="project-title">FitAlchemy</h3>
+
+              <p class="project-desc">
+                Personal fitness and nutrition web application integrating wger and Spoonacular APIs with persisted
+                custom workout routines and meal plans in MySQL.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MySQL</li>
+                <li>wger &amp; Spoonacular APIs</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="fitalchemy">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://github.com/AqilMizwar62/FitAlchemy.git" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon-link">
+                  <span>GitHub</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 07: AgriTrack -->
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-visual visual-agri" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="agriGlow" x1="0" y1="280" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.2" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#agriGlow)" />
+                <path d="M24 235C110 175 180 198 258 145C336 92 388 122 456 68" stroke="var(--accent)"
+                  stroke-opacity="0.7" stroke-width="1.5" />
+                <path d="M24 260C122 208 195 224 274 176C352 128 398 152 456 108" stroke="currentColor"
+                  stroke-opacity="0.25" stroke-width="1.2" />
+                <path d="M24 198C100 144 170 164 244 114C318 64 378 88 456 38" stroke="currentColor"
+                  stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="5 5" />
+                <circle cx="258" cy="145" r="7" fill="var(--accent)" />
+                <circle cx="258" cy="145" r="18" stroke="var(--accent)" stroke-opacity="0.35" />
+                <circle cx="152" cy="186" r="4" fill="currentColor" fill-opacity="0.7" />
+              </svg>
+              <span class="visual-tag">Java Enterprise &middot; Scheduling</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">07</span>
+                <span class="project-type">Agricultural Web App</span>
+              </div>
+
+              <h3 class="project-title">AgriTrack</h3>
+
+              <p class="project-desc">
+                Full-stack farm management and crop monitoring system with photo upload CRUD tracking and dynamic
+                harvest scheduling.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>Java Servlets</li>
+                <li>JSP &amp; JSTL</li>
+                <li>MySQL</li>
+                <li>HTML / CSS / JS</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="agritrack">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://github.com/AqilMizwar62/AgriTrack.git" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon-link">
+                  <span>GitHub</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 08: DobiDemo QA -->
+          <article class="project-card" data-category="qa" data-reveal>
+            <div class="project-visual visual-dobi" aria-hidden="true">
+              <svg class="visual-art" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="dobiGlow" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.18" />
+                    <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="280" fill="url(#dobiGlow)" />
+                <rect x="84" y="64" width="312" height="40" rx="3" stroke="currentColor" stroke-opacity="0.18" />
+                <path d="M104 84L110 90L122 78" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <rect x="138" y="81" width="144" height="6" rx="2" fill="currentColor" fill-opacity="0.28" />
+
+                <rect x="84" y="120" width="312" height="40" rx="3" stroke="var(--accent)" stroke-opacity="0.5" />
+                <path d="M104 140L110 146L122 134" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <rect x="138" y="137" width="188" height="6" rx="2" fill="var(--accent)" fill-opacity="0.7" />
+
+                <rect x="84" y="176" width="312" height="40" rx="3" stroke="currentColor" stroke-opacity="0.18" />
+                <path d="M104 196L110 202L122 190" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <rect x="138" y="193" width="122" height="6" rx="2" fill="currentColor" fill-opacity="0.22" />
+              </svg>
+              <span class="visual-tag">Automated QA &middot; STP / STD</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-top-row">
+                <span class="project-num">08</span>
+                <span class="project-type">Quality Assurance</span>
+              </div>
+
+              <h3 class="project-title">DobiDemo System</h3>
+
+              <p class="project-desc">
+                Automated functional and performance test execution in IntelliJ IDEA backed by comprehensive Software
+                Test Plan (STP) and Software Test Description (STD) documentation.
+              </p>
+
+              <ul class="tech-list" aria-label="Tech stack">
+                <li>IntelliJ IDEA</li>
+                <li>Automated Test Scripts</li>
+                <li>STP &amp; STD</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn-text" data-project-open="dobidemo">
+                  <span>Project details</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <span class="project-meta-tag">July 2025</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =======================================================
+         SECTION 03: CERTIFICATIONS & TRAINING
+    ======================================================== -->
+    <section id="certifications" class="section certs-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-title-group">
+            <span class="section-index">03 / CERTIFICATIONS &amp; TRAINING</span>
+            <h2 class="section-heading">Certifications &amp; <span class="italic-accent">Training</span></h2>
+          </div>
+
+          <span class="certs-summary-badge">04 Verified &middot; 01 In Progress</span>
+        </div>
+
+        <p class="section-lead" data-reveal>
+          Verified industry certifications and cloud-native training across data analytics, AWS cloud architecture,
+          containers &amp; Kubernetes, and cybersecurity. Select any certificate to inspect full-screen.
+        </p>
+
+        <div class="certs-grid">
+
+          <!-- Certificate 01: CompTIA Data+ -->
+          <article class="cert-card" data-reveal>
+            <button type="button" class="cert-preview-btn" data-cert-zoom
+              data-cert-title="CompTIA Data+ (DA0-002)"
+              data-cert-img="./assets/images/certificate/comptia-data-plus.png"
+              data-cert-pdf="./assets/images/certificate/CompTIA%20Data+%20ce%20certificate.pdf"
+              data-cert-verify="https://verify.comptia.org"
+              aria-label="Inspect CompTIA Data+ certificate full-screen">
+              <img src="./assets/images/certificate/comptia-data-plus.png"
+                alt="CompTIA Data+ CE Certificate awarded to Aqil Mizwar Bin Mohd Roslan" class="cert-img" width="2000"
+                height="1545" loading="lazy">
+              <span class="cert-zoom-hint" aria-hidden="true">
+                <span>Inspect</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M9 21H3v-6"></path>
+                  <path d="M21 3l-7 7"></path>
+                  <path d="M3 21l7-7"></path>
+                </svg>
+              </span>
             </button>
 
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
+            <div class="cert-body">
+              <div class="cert-top-row">
+                <span class="cert-num">01</span>
+                <span class="cert-date">Jun 2026 &ndash; Jun 2029</span>
+              </div>
+              <h3 class="cert-title">CompTIA Data+ (DA0-002)</h3>
+              <p class="cert-issuer">CompTIA &middot; Data Analytics &amp; Governance</p>
 
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
+              <div class="cert-actions">
+                <button type="button" class="btn-text" data-cert-zoom
+                  data-cert-title="CompTIA Data+ (DA0-002)"
+                  data-cert-img="./assets/images/certificate/comptia-data-plus.png"
+                  data-cert-pdf="./assets/images/certificate/CompTIA%20Data+%20ce%20certificate.pdf"
+                  data-cert-verify="https://verify.comptia.org">
+                  <span>View certificate</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://verify.comptia.org" target="_blank" rel="noopener noreferrer" class="btn-icon-link">
+                  <span>Verify</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
               </div>
             </div>
-          </section>
+          </article>
+
+          <!-- Certificate 02: AWS Cloud Technical Essentials -->
+          <article class="cert-card" data-reveal>
+            <button type="button" class="cert-preview-btn" data-cert-zoom
+              data-cert-title="AWS Cloud Technical Essentials"
+              data-cert-img="./assets/images/certificate/aws-cloud-technical-essentials.png"
+              data-cert-pdf="./assets/images/certificate/Coursera%200QUQW7DD86WO.pdf"
+              data-cert-verify="https://coursera.org/verify/0QUQW7DD86WO"
+              aria-label="Inspect AWS Cloud Technical Essentials certificate full-screen">
+              <img src="./assets/images/certificate/aws-cloud-technical-essentials.png"
+                alt="AWS Cloud Technical Essentials Coursera Certificate for Aqil Mizwar Mohd Roslan" class="cert-img"
+                width="2000" height="1545" loading="lazy">
+              <span class="cert-zoom-hint" aria-hidden="true">
+                <span>Inspect</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M9 21H3v-6"></path>
+                  <path d="M21 3l-7 7"></path>
+                  <path d="M3 21l7-7"></path>
+                </svg>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <div class="cert-top-row">
+                <span class="cert-num">02</span>
+                <span class="cert-date">Dec 2026</span>
+              </div>
+              <h3 class="cert-title">AWS Cloud Technical Essentials</h3>
+              <p class="cert-issuer">Amazon Web Services &middot; Coursera</p>
+
+              <div class="cert-actions">
+                <button type="button" class="btn-text" data-cert-zoom
+                  data-cert-title="AWS Cloud Technical Essentials"
+                  data-cert-img="./assets/images/certificate/aws-cloud-technical-essentials.png"
+                  data-cert-pdf="./assets/images/certificate/Coursera%200QUQW7DD86WO.pdf"
+                  data-cert-verify="https://coursera.org/verify/0QUQW7DD86WO">
+                  <span>View certificate</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://coursera.org/verify/0QUQW7DD86WO" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon-link">
+                  <span>Verify</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 03: IBM Containers w/ Docker, Kubernetes & OpenShift -->
+          <article class="cert-card" data-reveal>
+            <button type="button" class="cert-preview-btn" data-cert-zoom
+              data-cert-title="Introduction to Containers w/ Docker, Kubernetes & OpenShift"
+              data-cert-img="./assets/images/certificate/ibm-containers-docker-k8s.png"
+              data-cert-pdf="./assets/images/certificate/Coursera%2046A9O6VTZ41I.pdf"
+              data-cert-verify="https://coursera.org/verify/46A9O6VTZ41I"
+              aria-label="Inspect IBM Containers with Docker, Kubernetes and OpenShift certificate full-screen">
+              <img src="./assets/images/certificate/ibm-containers-docker-k8s.png"
+                alt="IBM Introduction to Containers with Docker, Kubernetes and OpenShift Coursera Certificate for Aqil Mizwar Mohd Roslan"
+                class="cert-img" width="2000" height="1545" loading="lazy">
+              <span class="cert-zoom-hint" aria-hidden="true">
+                <span>Inspect</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M9 21H3v-6"></path>
+                  <path d="M21 3l-7 7"></path>
+                  <path d="M3 21l7-7"></path>
+                </svg>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <div class="cert-top-row">
+                <span class="cert-num">03</span>
+                <span class="cert-date">Dec 2026</span>
+              </div>
+              <h3 class="cert-title">Introduction to Containers w/ Docker, Kubernetes &amp; OpenShift</h3>
+              <p class="cert-issuer">IBM &middot; Coursera</p>
+
+              <div class="cert-actions">
+                <button type="button" class="btn-text" data-cert-zoom
+                  data-cert-title="Introduction to Containers w/ Docker, Kubernetes & OpenShift"
+                  data-cert-img="./assets/images/certificate/ibm-containers-docker-k8s.png"
+                  data-cert-pdf="./assets/images/certificate/Coursera%2046A9O6VTZ41I.pdf"
+                  data-cert-verify="https://coursera.org/verify/46A9O6VTZ41I">
+                  <span>View certificate</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="https://coursera.org/verify/46A9O6VTZ41I" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon-link">
+                  <span>Verify</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 04: Cisco Introduction to Cybersecurity -->
+          <article class="cert-card" data-reveal>
+            <button type="button" class="cert-preview-btn" data-cert-zoom
+              data-cert-title="Introduction to Cybersecurity"
+              data-cert-img="./assets/images/certificate/cisco-intro-cybersecurity.png"
+              data-cert-pdf="./assets/images/certificate/Introduction_to_Cybersecurity_certificate_aqilmizwar42-gmail-com_4d7c6d97-d959-4f09-adcc-28fffb599aff.pdf"
+              data-cert-verify=""
+              aria-label="Inspect Cisco Introduction to Cybersecurity certificate full-screen">
+              <img src="./assets/images/certificate/cisco-intro-cybersecurity.png"
+                alt="Cisco Networking Academy Introduction to Cybersecurity Certificate for Aqil Mizwar Mohd Roslan"
+                class="cert-img" width="2000" height="1355" loading="lazy">
+              <span class="cert-zoom-hint" aria-hidden="true">
+                <span>Inspect</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M9 21H3v-6"></path>
+                  <path d="M21 3l-7 7"></path>
+                  <path d="M3 21l7-7"></path>
+                </svg>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <div class="cert-top-row">
+                <span class="cert-num">04</span>
+                <span class="cert-date">Dec 2026</span>
+              </div>
+              <h3 class="cert-title">Introduction to Cybersecurity</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+
+              <div class="cert-actions">
+                <button type="button" class="btn-text" data-cert-zoom
+                  data-cert-title="Introduction to Cybersecurity"
+                  data-cert-img="./assets/images/certificate/cisco-intro-cybersecurity.png"
+                  data-cert-pdf="./assets/images/certificate/Introduction_to_Cybersecurity_certificate_aqilmizwar42-gmail-com_4d7c6d97-d959-4f09-adcc-28fffb599aff.pdf"
+                  data-cert-verify="">
+                  <span>View certificate</span>
+                  <span class="btn-underline" aria-hidden="true"></span>
+                </button>
+                <a href="./assets/images/certificate/Introduction_to_Cybersecurity_certificate_aqilmizwar42-gmail-com_4d7c6d97-d959-4f09-adcc-28fffb599aff.pdf"
+                  download class="btn-icon-link">
+                  <span>PDF</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
         </div>
-      </article>
+
+        <!-- Ongoing Training Callout -->
+        <div class="cert-ongoing" data-reveal>
+          <div class="cert-ongoing-left">
+            <span class="cert-status-badge">
+              <span class="cert-status-dot" aria-hidden="true"></span>
+              In Progress
+            </span>
+            <div>
+              <strong class="cert-ongoing-title">CloudIgnite (AWS Program)</strong>
+              <p class="cert-ongoing-meta">Forward College &middot; Cloud Engineering Track</p>
+            </div>
+          </div>
+          <span class="cert-ongoing-tag">05 / ACTIVE TRAINING</span>
+        </div>
+      </div>
+    </section>
 
 
-<!--
-        - #RESUME
-      -->
+    <!-- =======================================================
+         SECTION 04: RESUME SHOWCASE
+    ======================================================== -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-title-group">
+            <span class="section-index">04 / RESUME</span>
+            <h2 class="section-heading">Curriculum <span class="italic-accent">Vitae</span></h2>
+          </div>
 
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="resume-content">
-          <!-- Tampilkan resume sebagai gambar agar terlihat penuh dan responsif -->
-          <img src="./assets/Resume_Aqil.png" alt="Resume Aqil Mizwar" style="width: 100%; height: auto; border-radius: 14px; box-shadow: var(--shadow-2);">
-          
-          <!-- Tombol untuk mengunduh versi PDF -->
-          <div style="text-align: center; margin-top: 25px;">
-            <a href="./assets/Resume_AqilMizwar_Internship.pdf" download style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; background: var(--bg-gradient-onyx); color: var(--orange-yellow-crayola); border: 1px solid var(--jet); border-radius: 14px; font-weight: 500; font-size: var(--fs-6);">
-              <ion-icon name="download-outline" style="font-size: 18px;"></ion-icon> Download PDF
+          <div class="resume-header-actions">
+            <button type="button" class="btn-outline" data-resume-zoom>
+              <span>Inspect full view</span>
+            </button>
+            <a href="./assets/Resume_AqilMizwar_Internship.pdf" download class="btn-solid">
+              <span>Download PDF</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
             </a>
           </div>
-        </section>
+        </div>
 
-      </article>
+        <div class="resume-stage" data-reveal>
+          <button type="button" class="resume-frame" data-resume-zoom aria-label="Open full-screen resume preview">
+            <img src="./assets/Resume_Aqil.png" alt="Resume of Aqil Mizwar" class="resume-img" width="1414"
+              height="2000" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
 
-    </div>
 
+    <!-- =======================================================
+         SECTION 05: CONTACT & FOOTER
+    ======================================================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <span class="section-index">05 / GET IN TOUCH</span>
+
+          <h2 class="contact-headline">
+            Open to full-time roles in<br>
+            <span class="italic-accent">SWE, QA &amp; Cloud</span> engineering.
+          </h2>
+
+          <div class="contact-actions-row">
+            <a href="mailto:aqilmizwar42@gmail.com" class="contact-email-link">
+              <span>aqilmizwar42@gmail.com</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+
+            <button type="button" class="btn-outline" data-copy-email="aqilmizwar42@gmail.com">
+              <span data-copy-feedback>Copy email address</span>
+            </button>
+          </div>
+
+          <div class="contact-meta-grid">
+            <div class="contact-meta-col">
+              <span class="meta-label">Phone</span>
+              <a href="tel:+601121634293" class="meta-link">+6011-21634293</a>
+            </div>
+            <div class="contact-meta-col">
+              <span class="meta-label">Location</span>
+              <span class="meta-text">Kota Bharu, Kelantan, Malaysia</span>
+            </div>
+            <div class="contact-meta-col">
+              <span class="meta-label">GitHub</span>
+              <a href="https://github.com/AqilMizwar62" target="_blank" rel="noopener noreferrer"
+                class="meta-link">github.com/AqilMizwar62 &#8599;</a>
+            </div>
+            <div class="contact-meta-col">
+              <span class="meta-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/aqil-mizwar-567b15299" target="_blank" rel="noopener noreferrer"
+                class="meta-link">linkedin.com/in/aqil-mizwar &#8599;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span data-year>2026</span> Aqil Mizwar. Software Engineering Graduate.</p>
+      <a href="#top" class="back-top-btn" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
 
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
+  <!-- =========================================================
+       MODALS (Project Details, Reference, Resume Lightbox)
+  ========================================================== -->
+  <div class="modal-backdrop" data-modal="project" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="project-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <span class="section-index" data-pm-index>01 / PROJECT</span>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="project-modal-title" data-pm-title>Project Title</h3>
+      <ul class="tech-list modal-tech" data-pm-tech></ul>
+      <ul class="modal-duties" data-pm-duties></ul>
+      <div class="modal-footer" data-pm-footer>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-solid" data-pm-link>
+          <span data-pm-link-label>View Repository on GitHub</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
 
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <!-- Reference Modal -->
+  <div class="modal-backdrop" data-modal="reference" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="ref-modal-title">
+    <div class="modal-sheet modal-sheet--compact">
+      <div class="modal-header">
+        <span class="section-index" data-rm-role>REFERENCE</span>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <h3 class="modal-title" id="ref-modal-title" data-rm-name>Reference Name</h3>
+      <p class="modal-sub">
+        <a href="#" class="inline-link" data-rm-contact>contact</a>
+      </p>
+    </div>
+  </div>
 
+  <!-- Certificate Lightbox -->
+  <div class="modal-backdrop modal-backdrop--lightbox" data-modal="certificate" aria-hidden="true" role="dialog"
+    aria-modal="true" aria-labelledby="cert-lightbox-title">
+    <div class="lightbox-toolbar lightbox-toolbar--split">
+      <span class="lightbox-title" id="cert-lightbox-title" data-cert-modal-title>Certificate</span>
+      <div class="lightbox-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-outline" data-cert-modal-verify>
+          <span>Verify</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"></path>
+            <path d="M7 7h10v10"></path>
+          </svg>
+        </a>
+        <a href="#" download class="btn-solid" data-cert-modal-pdf>Download PDF</a>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close certificate preview">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox-body lightbox-body--cert">
+      <img src="" alt="" data-cert-modal-img>
+    </div>
+  </div>
+
+  <!-- Resume Lightbox -->
+  <div class="modal-backdrop modal-backdrop--lightbox" data-modal="resume" aria-hidden="true" role="dialog"
+    aria-modal="true" aria-label="Resume full preview">
+    <div class="lightbox-toolbar">
+      <a href="./assets/Resume_AqilMizwar_Internship.pdf" download class="btn-solid">Download PDF</a>
+      <button type="button" class="modal-close" data-modal-close aria-label="Close preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox-body">
+      <img src="./assets/Resume_Aqil.png" alt="Full resolution resume of Aqil Mizwar" width="1414" height="2000">
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <!-- Lightweight Portfolio Script -->
+  <script src="./assets/js/script.js" defer></script>
 </body>
 
 </html>
